@@ -3,7 +3,7 @@ Users are prompted with a random Western major triad and have to select its thre
 two minutes to recall the notes for as many chords as possible before the game’s score stops updating. Scores are formatted as (correct/total attempts). The user
 has infinite hints, with hints providing the second note of the triad.
 
-See further planning for this project here: https://docs.google.com/document/d/1eprrdDWItbkHqo_MnmPvnZhisqbwPleK/edit?usp=sharing&ouid=112624929699551009222&rtpof=true&sd=true
+See further planning and reflections for this project here: https://docs.google.com/document/d/1eprrdDWItbkHqo_MnmPvnZhisqbwPleK/edit?usp=sharing&ouid=112624929699551009222&rtpof=true&sd=true
 
 AI Contributions: 
 This code was generated with the assistance of ChatGPT.
